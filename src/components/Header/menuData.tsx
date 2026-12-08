@@ -14,6 +14,12 @@ const menuData: Menu[] = [
     path: "/#benefits",
   },
   {
+    id: 4,
+    title: "FIRE Calculator",
+    newTab: false,
+    path: "https://fire.soltechforge.com/",
+  },
+  {
     id: 3,
     title: "Support",
     newTab: false,

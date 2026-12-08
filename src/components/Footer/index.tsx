@@ -10,6 +10,7 @@ const Footer = () => {
             <ul className="flex items-center gap-8">
               <FooterTextButton href="#" text="English" />
               <FooterTextButton href="https://doc-hosting.flycricket.io/soltech-forge/d023592d-086a-400a-99b8-358e57519ea5/privacy" text="Privacy Policy" />
+              <FooterTextButton href="https://fire.soltechforge.com/" text="FIRE Calculator" />
               <FooterTextButton href="/support" text="Support" />
             </ul>
           </div>
